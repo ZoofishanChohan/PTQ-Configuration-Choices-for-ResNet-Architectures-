@@ -9,7 +9,7 @@ An empirical ablation of PyTorch eager-mode **post-training static quantization 
 | Weight granularity | per-tensor, per-channel (both symmetric) |
 | Calibration set size | 1 %, 5 %, 20 %, 100 % of the training set |
 
-This repository contains the notebooks, the per-configuration results, and the per-image predictions and statistics used in the paper. **It does not propose a new quantization algorithm.**
+This repository contains the notebooks, the per-configuration results, and the per-image predictions and statistics used in the paper.
 
 <!-- TODO: add paper link / DOI and venue once the camera-ready is published -->
 
