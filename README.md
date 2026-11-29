@@ -130,9 +130,9 @@ Part B is provided for anyone who wants to remove the main limitation described 
 ```bibtex
 @inproceedings{TODO_key,
   title     = {An Empirical Study of Quantization Configuration Choices in Post-Training Static Quantization for ResNet Architectures on CIFAR-10/100},
-  author    = {TODO},
-  booktitle = {TODO},
-  year      = {TODO}
+  author    = {Zoofishan Chohan},
+  Conference = {International Conference on Computing, Intelligence and Innovation},
+  year      = {2026}
 }
 ```
 
