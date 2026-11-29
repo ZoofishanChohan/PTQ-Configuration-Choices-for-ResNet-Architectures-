@@ -132,7 +132,7 @@ Part B is provided for anyone who wants to remove the main limitation described 
   title     = {An Empirical Study of Quantization Configuration Choices in Post-Training Static Quantization for ResNet Architectures on CIFAR-10/100},
   author    = {Zoofishan Chohan},
   Conference = {International Conference on Computing, Intelligence and Innovation, ICCII 202},
-  Online     = {IEEE Xplore,}
+  Online     = {IEEE Xplore},
   year      = {2026}
 }
 ```
