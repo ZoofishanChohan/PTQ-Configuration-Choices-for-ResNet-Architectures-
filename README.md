@@ -131,7 +131,7 @@ Part B is provided for anyone who wants to remove the main limitation described 
 @inproceedings{TODO_key,
   title     = {An Empirical Study of Quantization Configuration Choices in Post-Training Static Quantization for ResNet Architectures on CIFAR-10/100},
   author    = {Zoofishan Chohan},
-  Conference = {International Conference on Computing, Intelligence and Innovation},
+  Conference = {International Conference on Computing, Intelligence and Innovation, ICCII 202},
   year      = {2026}
 }
 ```
